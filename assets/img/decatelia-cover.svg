@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Превью лендинга Decatelia">
+  <defs>
+    <linearGradient id="fabricA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C98A66"/>
+      <stop offset="0.55" stop-color="#B4552D"/>
+      <stop offset="1" stop-color="#7C3A1E"/>
+    </linearGradient>
+    <linearGradient id="fabricB" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#AEB39B"/>
+      <stop offset="1" stop-color="#6E7760"/>
+    </linearGradient>
+    <linearGradient id="fabricC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F1E7D7"/>
+      <stop offset="1" stop-color="#D9C6AA"/>
+    </linearGradient>
+    <pattern id="linen" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 3h6M3 0v6" stroke="#1E1A17" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="#F4EFE6"/>
+  <rect width="1200" height="800" fill="url(#linen)"/>
+
+  <!-- header -->
+  <text x="64" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#1E1A17">D.</text>
+  <text x="108" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="3" fill="#1E1A17">DECATELIA</text>
+  <text x="108" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="8" letter-spacing="1.4" fill="#6F655B">СТУДИЯ ТЕКСТИЛЬНОГО ДИЗАЙНА</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#4B433C">
+    <text x="620" y="66">Подход</text>
+    <text x="690" y="66">Услуги</text>
+    <text x="752" y="66">Материалы</text>
+    <text x="838" y="66">Работы</text>
+    <text x="900" y="66">Процесс</text>
+  </g>
+  <rect x="1002" y="40" width="134" height="40" rx="20" fill="#1E1A17"/>
+  <text x="1069" y="65" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" letter-spacing="0.6" fill="#F7F2E9">Обсудить проект</text>
+
+  <!-- hero left -->
+  <text x="64" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="10" letter-spacing="2.4" fill="#B4552D">СТУДИЯ ТЕКСТИЛЬНОГО ДИЗАЙНА · ЧЕЛЯБИНСК</text>
+  <text x="64" y="286" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#1E1A17">Текстильный дизайн</text>
+  <text x="64" y="350" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#1E1A17">интерьера.</text>
+  <text x="64" y="410" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#6F655B">Индивидуальные решения со вкусом и опытом.</text>
+  <text x="64" y="434" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#6F655B">Разработка концепции, пошив штор, покрывал</text>
+  <text x="64" y="458" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#6F655B">и установка под ключ.</text>
+
+  <rect x="64" y="506" width="208" height="48" rx="24" fill="#B4552D"/>
+  <text x="168" y="535" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" letter-spacing="0.5" fill="#FFF9F1">Хочу обсудить проект</text>
+  <text x="292" y="535" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#1E1A17">Смотреть работы →</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#6F655B">
+    <text x="64" y="612">Индивидуальные эскизы</text>
+    <text x="240" y="612">Собственная мастерская</text>
+    <text x="430" y="612">Монтаж под ключ</text>
+  </g>
+  <path d="M64 634H640" stroke="#D9CBB8" stroke-width="1"/>
+
+  <!-- hero collage -->
+  <rect x="700" y="128" width="196" height="430" rx="98" fill="url(#fabricC)"/>
+  <rect x="700" y="128" width="196" height="430" rx="98" fill="url(#linen)"/>
+  <rect x="918" y="128" width="196" height="430" rx="98" fill="url(#fabricB)"/>
+  <rect x="918" y="128" width="196" height="430" rx="98" fill="url(#linen)"/>
+  <rect x="809" y="206" width="196" height="352" rx="98" fill="url(#fabricA)"/>
+  <rect x="809" y="206" width="196" height="352" rx="98" fill="url(#linen)"/>
+
+  <circle cx="1050" cy="150" r="52" fill="#F4EFE6" stroke="#D9CBB8"/>
+  <text x="1050" y="146" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#1E1A17">01</text>
+  <text x="1050" y="166" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="7" letter-spacing="1.4" fill="#6F655B">ФИЛОСОФИЯ</text>
+
+  <!-- footer strip -->
+  <rect x="0" y="700" width="1200" height="100" fill="#1E1A17"/>
+  <text x="64" y="742" font-family="Segoe UI, Arial, sans-serif" font-size="9" letter-spacing="2" fill="#B9AE9E">ТЕКСТИЛЬ, КОТОРЫЙ СОЗДАЁТ ХАРАКТЕР</text>
+  <text x="64" y="766" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#F7F2E9">Ваш интерьер может звучать иначе</text>
+  <text x="1090" y="758" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="10" letter-spacing="1" fill="#F7F2E9">DECATELIA →</text>
+</svg>

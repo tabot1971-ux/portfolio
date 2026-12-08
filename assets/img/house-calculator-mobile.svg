@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844" role="img" aria-label="Мобильная версия калькулятора стоимости каркасного дома">
+  <defs>
+    <linearGradient id="mCalcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241F1B"/>
+      <stop offset="1" stop-color="#171310"/>
+    </linearGradient>
+    <radialGradient id="mCalcGlow" cx="0.8" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#B4552D" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#B4552D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="390" height="844" fill="url(#mCalcBg)"/>
+  <rect width="390" height="844" fill="url(#mCalcGlow)"/>
+
+  <text x="24" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="8" letter-spacing="2" fill="#B4552D">КАЛЬКУЛЯТОР · ДЛЯ МЕНЕДЖЕРОВ</text>
+  <text x="24" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#F7F2E9">Каркасный</text>
+  <text x="24" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#F7F2E9">дом</text>
+  <text x="24" y="188" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#B9AE9E">Параметры → расчёт → смета</text>
+
+  <rect x="24" y="214" width="342" height="266" rx="20" fill="#FFFCF6"/>
+  <text x="44" y="246" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#6F655B">Площадь дома, м²</text>
+  <rect x="44" y="258" width="302" height="44" rx="10" fill="#F7F2E9" stroke="#E2D6C5"/>
+  <text x="60" y="286" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#1E1A17">120</text>
+  <text x="328" y="286" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#8C8174">м²</text>
+
+  <text x="44" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#6F655B">Этажность</text>
+  <rect x="44" y="346" width="144" height="38" rx="19" fill="#F7F2E9" stroke="#E2D6C5"/>
+  <rect x="48" y="350" width="68" height="30" rx="15" fill="#1E1A17"/>
+  <text x="82" y="369" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#F7F2E9">1 этаж</text>
+  <text x="150" y="369" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#6F655B">2 этажа</text>
+
+  <text x="204" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#6F655B">Каркас</text>
+  <rect x="204" y="346" width="142" height="38" rx="10" fill="#F7F2E9" stroke="#E2D6C5"/>
+  <text x="220" y="369" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#1E1A17">Стандарт</text>
+  <path d="M322 361l5 5 5-5" stroke="#6F655B" stroke-width="1.2" fill="none"/>
+
+  <text x="44" y="414" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#6F655B">Отделка</text>
+  <rect x="44" y="426" width="96" height="38" rx="10" fill="#F7F2E9" stroke="#B4552D" stroke-width="1.2"/>
+  <text x="92" y="449" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#1E1A17">Базовая</text>
+  <rect x="148" y="426" width="96" height="38" rx="10" fill="#F7F2E9" stroke="#E2D6C5"/>
+  <text x="196" y="449" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#1E1A17">Комфорт</text>
+  <rect x="252" y="426" width="94" height="38" rx="10" fill="#F7F2E9" stroke="#E2D6C5"/>
+  <text x="299" y="449" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#1E1A17">Премиум</text>
+
+  <rect x="24" y="498" width="342" height="164" rx="20" fill="#1E1A17" stroke="#3A332D"/>
+  <text x="44" y="526" font-family="Segoe UI, Arial, sans-serif" font-size="8" letter-spacing="1.4" fill="#B9AE9E">ПРЕДВАРИТЕЛЬНАЯ СТОИМОСТЬ</text>
+  <text x="44" y="568" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#F7F2E9">3 840 000 ₽</text>
+  <text x="44" y="588" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#8C8174">120 м² · 1 этаж · стандарт</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#B9AE9E">
+    <text x="44" y="616">Каркас и сборка</text>
+    <text x="44" y="636">Отделка и инженерия</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#F7F2E9" text-anchor="end">
+    <text x="346" y="616">1 420 000 ₽</text>
+    <text x="346" y="636">2 420 000 ₽</text>
+  </g>
+
+  <rect x="24" y="682" width="342" height="50" rx="25" fill="#B4552D"/>
+  <text x="195" y="713" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" letter-spacing="0.4" fill="#FFF9F1">Сформировать смету</text>
+  <text x="24" y="760" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#6F655B">Внутренний инструмент · расчёт для менеджеров</text>
+</svg>

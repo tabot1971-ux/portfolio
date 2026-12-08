@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кейс: VK-бот для спортивной школы «Вектор»</title>
+  <meta name="description" content="Бот в VK: ответы по базе знаний, запись на пробное занятие и лиды в Excel.">
+  <meta name="theme-color" content="#f7f2e9">
+<link rel="canonical" href="https://tabot1971-ux.github.io/portfolio/cases/sports-school-bot.html">
+  <meta property="og:url" content="https://tabot1971-ux.github.io/portfolio/cases/sports-school-bot.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Кейс: VK-бот для спортивной школы «Вектор»">
+  <meta property="og:description" content="Бот в VK: ответы по базе знаний, запись на пробное занятие и лиды в Excel.">
+  <meta property="og:image" content="https://tabot1971-ux.github.io/portfolio/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Кейс: VK-бот для спортивной школы «Вектор»">
+  <meta name="twitter:description" content="Бот в VK: ответы по базе знаний, запись на пробное занятие и лиды в Excel.">
+  <meta name="twitter:image" content="https://tabot1971-ux.github.io/portfolio/assets/img/og-image.png">
+
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CreativeWork","creator":{"name":"Татьяна Ботова","url":"https://tabot1971-ux.github.io/portfolio/","@type":"Person"},"name":"VK-бот для спортивной школы «Вектор»","description":"Ответы по базе знаний, запись на пробное занятие и лиды в Excel.","url":"https://tabot1971-ux.github.io/portfolio/cases/sports-school-bot.html"}
+</script>
+</head>
+<body data-page="sports">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">ТБ</span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">Татьяна Ботова</span>
+          <span class="brand-role" data-i18n="brand.role">digital-продукты</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="../index.html#cases" data-i18n="nav.cases">Кейсы</a>
+        <a href="../index.html#services" data-i18n="nav.services">Услуги</a>
+        <a href="../index.html#process" data-i18n="nav.process">Процесс</a>
+        <a href="../index.html#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="../index.html#contact" data-i18n="nav.contact">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Переключить язык">
+          <button type="button" data-lang="ru" class="is-active" aria-pressed="true">RU</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--dark btn--small" href="../index.html#contact" data-i18n="nav.cta">Обсудить проект</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню" data-i18n-aria-label="aria.menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav aria-label="Мобильная навигация">
+      <a href="../index.html#cases" data-i18n="nav.cases">Кейсы</a>
+      <a href="../index.html#services" data-i18n="nav.services">Услуги</a>
+      <a href="../index.html#process" data-i18n="nav.process">Процесс</a>
+      <a href="../index.html#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="../index.html#contact" data-i18n="nav.contact">Контакты</a>
+    </nav>
+    <a class="btn btn--primary" href="../index.html#contact" data-i18n="nav.cta">Обсудить проект</a>
+    <div class="mobile-menu-footer">
+      <div class="lang-switch" role="group" aria-label="Переключить язык">
+        <button type="button" data-lang="ru" class="is-active" aria-pressed="true">RU</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a href="https://github.com/tabot1971-ux" target="_blank" rel="noopener noreferrer">github.com/tabot1971-ux</a>
+      <span data-i18n="footer.tagline">Сайты, боты и digital-продукты для бизнеса. От идеи до запуска.</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <article>
+      <header class="case-hero">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a href="../index.html" data-i18n="casePage.home">Главная</a>
+            <span aria-hidden="true">/</span>
+            <a href="../index.html#cases" data-i18n="casePage.cases">Кейсы</a>
+            <span aria-hidden="true">/</span>
+            <span data-i18n="case.sports.title">VK-бот для спортивной школы</span>
+          </nav>
+
+          <div class="case-hero__tags">
+            <span class="tag tag--accent" data-i18n="case.sports.category">VK-бот</span>
+            <span class="tag">VK</span>
+            <span class="tag">LLM</span>
+            <span class="tag">Excel CRM</span>
+          </div>
+
+          <h1 data-i18n="sports.title">VK-бот для спортивной школы «Вектор»</h1>
+          <p class="lead" data-i18n="sports.lead">Бот в VK отвечает на вопросы, записывает на пробное занятие и ведёт клиентов в Excel — без ручной переписки.</p>
+
+          <div class="case-actions">
+            <a class="btn btn--primary" href="https://github.com/tabot1971-ux/ChatbotVector" target="_blank" rel="noopener noreferrer" data-i18n="casePage.viewCode">Смотреть код</a>
+            <a class="btn btn--outline" href="../index.html#contact" data-i18n="casePage.ctaButton">Обсудить проект</a>
+          </div>
+
+          <div class="case-meta">
+            <div>
+              <span data-i18n="casePage.year">Год</span>
+              <strong data-i18n="case.sports.year">2026</strong>
+            </div>
+            <div>
+              <span data-i18n="casePage.role">Роль</span>
+              <strong data-i18n="casePage.roleValue">Дизайн, сборка, интеграции</strong>
+            </div>
+            <div>
+              <span data-i18n="casePage.stack">Стек</span>
+              <strong>Python · VK API · LLM · Excel</strong>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="container case-cover">
+        <div class="browser reveal">
+          <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="../assets/img/sports-bot-cover.svg" width="1200" height="800" alt="VK-бот для спортивной школы: диалог и запись на пробное занятие">
+        </div>
+      </div>
+
+      <div class="container case-body">
+        <section class="case-section reveal">
+          <h2 data-i18n="casePage.task">Задача</h2>
+          <p data-i18n="sports.task">Школе «Вектор» нужно было автоматизировать первичную консультацию и запись: клиент задаёт вопросы в VK, выбирает направление и время, а школа получает структурированную заявку, а не переписку вручную.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2 data-i18n="casePage.solution">Решение</h2>
+          <p data-i18n="sports.solution">Собрала бота на Python: VK Long Poll, LLM по базе знаний и системному промпту, запись на пробное занятие, Excel-CRM, напоминания и админ-команды. Бот отвечает 24/7 и передаёт лида менеджеру.</p>
+        </section>
+
+        <section class="case-section reveal">
+          <h2 data-i18n="casePage.features">Что внутри</h2>
+          <ul class="feature-list">
+            <li data-i18n="sports.f1">Ответы по базе знаний через LLM</li>
+            <li data-i18n="sports.f2">Запись на пробное занятие</li>
+            <li data-i18n="sports.f3">Лиды и записи в Excel</li>
+            <li data-i18n="sports.f4">Напоминания о follow-up</li>
+            <li data-i18n="sports.f5">Админ-команды и защита доступа</li>
+            <li data-i18n="sports.f6">Self-test, логи и автозапуск</li>
+          </ul>
+        </section>
+
+        <section class="case-section reveal">
+          <h2 data-i18n="casePage.result">Результат</h2>
+          <div class="case-result">
+            <p data-i18n="sports.result">Бот работает в VK круглосуточно, снимает типовые консультации и сохраняет заявки в Excel. Клиент проходит путь от вопроса до пробного занятия, школа видит структурированные данные.</p>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2 data-i18n="casePage.gallery">Как это выглядит</h2>
+          <div class="case-gallery">
+            <img src="../assets/img/sports-bot-cover.svg" width="1200" height="800" alt="Сценарий VK-бота для спортивной школы" loading="lazy">
+            <div class="case-gallery__mobile">
+              <span class="case-gallery__label" data-i18n="casePage.mobile">Мобильная версия</span>
+              <div class="phone">
+                <img src="../assets/img/sports-bot-mobile.svg" width="390" height="844" alt="Мобильный экран VK-бота" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section reveal">
+          <h2 data-i18n="casePage.tools">Инструменты</h2>
+          <div class="tools-row">
+            <span class="chip">AI-ассистент</span>
+            <span class="chip">Python</span>
+            <span class="chip">VK API</span>
+            <span class="chip">LLM</span>
+            <span class="chip">Excel</span>
+            <span class="chip">GitHub</span>
+          </div>
+        </section>
+      </div>
+
+      <div class="container">
+        <div class="case-cta reveal">
+          <div>
+            <h2 data-i18n="casePage.ctaTitle">Хочу похожий проект</h2>
+            <p data-i18n="casePage.ctaText">Расскажите о задаче — предложу решение и назову сроки.</p>
+          </div>
+          <a class="btn btn--primary" href="../index.html#contact" data-i18n="casePage.ctaButton">Обсудить проект</a>
+        </div>
+
+        <nav class="case-nav" aria-label="Другие кейсы">
+          <a href="decatelia.html">
+            <span data-i18n="casePage.prev">Предыдущий кейс</span>
+            <strong data-i18n="case.decatelia.title">Decatelia — студия текстильного дизайна</strong>
+          </a>
+          <a href="school-goal-tracker.html">
+            <span data-i18n="casePage.next">Следующий кейс</span>
+            <strong data-i18n="case.tracker.title">Трекер целей для школы</strong>
+          </a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3 data-i18n="brand.name">Татьяна Ботова</h3>
+          <p data-i18n="footer.tagline">Сайты, боты и digital-продукты для бизнеса. От идеи до запуска.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.navTitle">Навигация</h4>
+          <nav aria-label="Навигация в футере">
+            <a href="../index.html#cases" data-i18n="nav.cases">Кейсы</a>
+            <a href="../index.html#services" data-i18n="nav.services">Услуги</a>
+            <a href="../index.html#process" data-i18n="nav.process">Процесс</a>
+            <a href="../index.html#faq" data-i18n="nav.faq">FAQ</a>
+            <a href="../index.html#contact" data-i18n="nav.contact">Контакты</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.contactTitle">Связь</h4>
+          <ul>
+            <li data-contact-item><a href="#" data-contact="telegram">Telegram</a></li>
+            <li data-contact-item><a href="#" data-contact="email">Email</a></li>
+            <li data-contact-item><a href="#" data-contact="phone">Телефон</a></li>
+            <li data-contact-item><a href="#" data-contact="github">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 Татьяна Ботова. Все права защищены.</span>
+        <a href="../privacy.html" data-i18n="footer.privacy">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Наверх" data-i18n-aria-label="aria.top">
+    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 15V5M5 10l5-5 5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="../assets/js/config.js" defer></script>
+  <script src="../assets/js/i18n.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/form.js" defer></script>
+</body>
+</html>

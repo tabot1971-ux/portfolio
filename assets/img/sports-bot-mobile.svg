@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844" role="img" aria-label="Мобильная версия VK-бота для спортивной школы">
+  <defs>
+    <linearGradient id="mBgBot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F2E9"/>
+      <stop offset="1" stop-color="#E8E4D6"/>
+    </linearGradient>
+    <linearGradient id="mBubble" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B4552D"/>
+      <stop offset="1" stop-color="#96431F"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="url(#mBgBot)"/>
+
+  <text x="24" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="9" letter-spacing="2" fill="#B4552D">VK-БОТ · СПОРТШКОЛА</text>
+  <text x="24" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#1E1A17">Запись</text>
+  <text x="24" y="160" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#1E1A17">без звонков</text>
+  <text x="24" y="192" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#6F655B">Ответы по базе знаний и запись</text>
+  <text x="24" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#6F655B">на пробное в одном диалоге</text>
+
+  <rect x="24" y="240" width="342" height="560" rx="32" fill="#1E1A17"/>
+  <rect x="36" y="252" width="318" height="536" rx="24" fill="#F7F2E9"/>
+  <rect x="148" y="260" width="94" height="14" rx="7" fill="#1E1A17"/>
+
+  <rect x="36" y="252" width="318" height="62" rx="24" fill="#1E1A17"/>
+  <rect x="36" y="282" width="318" height="32" fill="#1E1A17"/>
+  <circle cx="70" cy="283" r="15" fill="#79806B"/>
+  <text x="70" y="288" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#F7F2E9">В</text>
+  <text x="94" y="279" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" fill="#F7F2E9">Спортшкола «Вектор»</text>
+  <text x="94" y="293" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#B9AE9E">онлайн</text>
+
+  <rect x="50" y="330" width="226" height="42" rx="12" fill="#ECE5D8"/>
+  <text x="62" y="348" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#1E1A17">Здравствуйте! Запишемся</text>
+  <text x="62" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#1E1A17">на пробное занятие?</text>
+
+  <rect x="182" y="384" width="158" height="30" rx="12" fill="url(#mBubble)"/>
+  <text x="261" y="403" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#FFF9F1">Да, на плавание</text>
+
+  <rect x="50" y="426" width="238" height="62" rx="12" fill="#ECE5D8"/>
+  <text x="62" y="444" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#1E1A17">Пробное или абонемент?</text>
+  <rect x="62" y="454" width="100" height="22" rx="11" fill="#1E1A17"/>
+  <text x="112" y="469" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#F7F2E9">Пробное</text>
+  <rect x="170" y="454" width="108" height="22" rx="11" fill="#FFFCF6" stroke="#D9CBB8"/>
+  <text x="224" y="469" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#1E1A17">Абонемент</text>
+
+  <rect x="182" y="500" width="158" height="26" rx="12" fill="url(#mBubble)"/>
+  <text x="261" y="517" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#FFF9F1">Пробное</text>
+
+  <rect x="50" y="538" width="238" height="96" rx="12" fill="#ECE5D8"/>
+  <text x="62" y="556" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#1E1A17">Свободное время:</text>
+  <rect x="62" y="564" width="212" height="20" rx="7" fill="#FFFCF6" stroke="#D9CBB8"/>
+  <text x="72" y="578" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#1E1A17">Пн · 18:00</text>
+  <rect x="62" y="588" width="212" height="20" rx="7" fill="#FFFCF6" stroke="#D9CBB8"/>
+  <text x="72" y="602" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#1E1A17">Ср · 19:30</text>
+  <rect x="62" y="612" width="212" height="20" rx="7" fill="#B4552D"/>
+  <text x="72" y="626" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#FFF9F1">Сб · 10:00 · выбрано</text>
+
+  <rect x="50" y="646" width="238" height="58" rx="12" fill="#1E1A17"/>
+  <text x="62" y="664" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#B9AE9E">ЗАЯВКА</text>
+  <text x="62" y="684" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#F7F2E9">Сохранена в Excel</text>
+  <text x="62" y="698" font-family="Segoe UI, Arial, sans-serif" font-size="7" fill="#B9AE9E">пробное · плавание</text>
+  <circle cx="266" cy="675" r="14" fill="#B4552D"/>
+  <path d="M260 675l4 4 8-9" fill="none" stroke="#FFF9F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="50" y="716" width="238" height="36" rx="18" fill="#ECE5D8"/>
+  <text x="64" y="738" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#8C8174">Сообщение…</text>
+  <circle cx="298" cy="734" r="18" fill="#B4552D"/>
+  <path d="M292 734l12-5-5 12-2-5z" fill="#FFF9F1"/>
+
+  <rect x="50" y="760" width="238" height="22" rx="11" fill="#FFFCF6" stroke="#E2D6C5"/>
+  <text x="169" y="775" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" fill="#6F655B">Работает круглосуточно</text>
+</svg>
