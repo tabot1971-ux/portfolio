@@ -1767,7 +1767,7 @@ body.menu-open .mobile-menu {
 }
 
 .case-meta strong {
-  font-size: 0.86rem;
+  font-size: 0.95rem;
   font-weight: 500;
 }
 
@@ -1810,11 +1810,13 @@ body.menu-open .mobile-menu {
 }
 
 .case-section h2 {
-  font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+  font-size: clamp(1.8rem, 3.4vw, 2.4rem);
   margin-bottom: 16px;
 }
 
 .case-section p {
+  font-size: 1rem;
+  line-height: 1.65;
   color: var(--muted);
   margin-bottom: 14px;
 }
@@ -1835,9 +1837,9 @@ body.menu-open .mobile-menu {
 .feature-list li {
   position: relative;
   padding-left: 26px;
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: #4b433c;
-  line-height: 1.45;
+  line-height: 1.55;
 }
 
 .feature-list li::before {
@@ -1862,7 +1864,8 @@ body.menu-open .mobile-menu {
 
 .case-result p {
   color: var(--text);
-  font-size: 0.98rem;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 .case-gallery {
