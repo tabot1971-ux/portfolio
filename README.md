@@ -8,6 +8,10 @@
 - Форма заявки с отправкой в Google Таблицу (Google Apps Script).
 - Адаптив, анимации, SEO-разметка, страница 404 и политика конфиденциальности.
 
+**Сайт:** https://tabot1971-ux.github.io/portfolio/
+
+![Первый экран сайта](docs/screenshots/portfolio-hero.jpg)
+
 ---
 
 ## Быстрый старт
@@ -118,18 +122,15 @@ const CONFIG = {
 
 ## Публикация
 
-### GitHub Pages (быстрый предпросмотр)
+### GitHub Pages
 
-1. Создайте репозиторий на GitHub.
-2. Загрузите файлы проекта в ветку `main`.
-3. **Settings → Pages → Source:** Deploy from a branch → `main` → `/ (root)`.
-4. Сайт будет доступен по адресу `https://<username>.github.io/<repo>/`.
+Сайт уже опубликован: **https://tabot1971-ux.github.io/portfolio/**
 
-Сейчас `canonical`, `og:url`, `og:image` и `sitemap.xml` указывают на предполагаемый адрес GitHub Pages:
+Обновление: внесите изменения в ветку `main` и выполните `git push` — GitHub Pages пересоберёт сайт автоматически.
 
-`https://tabot1971-ux.github.io/portfolio/`
+`canonical`, `og:url`, `og:image`, `sitemap.xml` и `robots.txt` уже указывают на этот адрес.
 
-Если сайт будет на другом домене, замените этот адрес в:
+Если сайт переедет на другой домен, замените этот адрес в:
 - `index.html` и страницах кейсов (`canonical`, `og:url`, `og:image`, `twitter:image`);
 - `sitemap.xml`;
 - `robots.txt`.
@@ -214,6 +215,7 @@ portfolio/
 ├── index.html
 ├── privacy.html
 ├── 404.html
+├── .nojekyll
 ├── cases/
 │   ├── decatelia.html
 │   ├── sports-school-bot.html
@@ -240,6 +242,9 @@ portfolio/
 │       ├── i18n.js
 │       ├── main.js
 │       └── form.js
+├── docs/
+│   └── screenshots/
+│       └── portfolio-hero.jpg
 ├── google-apps-script.gs
 ├── serve.ps1
 ├── robots.txt
