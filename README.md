@@ -12,6 +12,8 @@
 
 ![Первый экран сайта](docs/screenshots/portfolio-hero.jpg)
 
+<img src="docs/screenshots/portfolio-mobile.jpg" width="300" alt="Мобильная версия сайта">
+
 ---
 
 ## Быстрый старт
