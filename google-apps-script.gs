@@ -68,17 +68,28 @@ function doPost(e) {
         "Таблица: " + ss.getUrl()
       ].join("\n");
 
-      const options = {
-        to: NOTIFY_EMAIL,
-        subject: "Новая заявка с портфолио: " + name,
-        body: emailBody
-      };
+      const recipients = NOTIFY_EMAIL
+        .split(",")
+        .map(function (email) { return email.trim(); })
+        .filter(Boolean);
 
-      if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact)) {
-        options.replyTo = contact;
-      }
+      recipients.forEach(function (to) {
+        const options = {
+          to: to,
+          subject: "Новая заявка с портфолио: " + name,
+          body: emailBody
+        };
 
-      MailApp.sendEmail(options);
+        if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact)) {
+          options.replyTo = contact;
+        }
+
+        try {
+          MailApp.sendEmail(options);
+        } catch (error) {
+          console.error("Не удалось отправить письмо на " + to + ": " + error);
+        }
+      });
     }
 
     return jsonResponse({ ok: true });
