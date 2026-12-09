@@ -237,6 +237,7 @@ portfolio/
 │   │   ├── school-tracker-mobile.svg
 │   │   ├── house-calculator-cover.jpg
 │   │   ├── house-calculator-mobile.svg
+│   │   ├── tatyana.jpg
 │   │   ├── favicon.svg
 │   │   └── og-image.png
 │   └── js/
