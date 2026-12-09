@@ -15,7 +15,7 @@
 
 const SHEET_ID = ""; // необязательно: ID таблицы, если скрипт отдельный
 const SHEET_NAME = "Заявка"; // если лист называется иначе — будет взят первый
-const NOTIFY_EMAIL = ""; // необязательно: email для уведомлений
+const NOTIFY_EMAIL = "tabot1971@gmail.com"; // email для уведомлений о заявках
 const MAX_REQUESTS_PER_HOUR = 30;
 
 function doPost(e) {
@@ -55,17 +55,30 @@ function doPost(e) {
     ]);
 
     if (NOTIFY_EMAIL) {
-      MailApp.sendEmail({
+      const emailBody = [
+        "Новая заявка с портфолио",
+        "",
+        "Имя: " + name,
+        "Контакт: " + contact,
+        "Тип проекта: " + clean(data.type, 40),
+        "Задача: " + clean(data.message, 1000),
+        "Язык: " + clean(data.lang, 2),
+        "Страница: " + clean(data.page, 300),
+        "Время: " + Utilities.formatDate(new Date(), Session.getScriptTimeZone(), "dd.MM.yyyy HH:mm"),
+        "Таблица: " + ss.getUrl()
+      ].join("\n");
+
+      const options = {
         to: NOTIFY_EMAIL,
-        subject: "Новая заявка с портфолио",
-        body:
-          "Имя: " + name +
-          "\nКонтакт: " + contact +
-          "\nТип проекта: " + clean(data.type, 40) +
-          "\nЗадача: " + clean(data.message, 1000) +
-          "\nЯзык: " + clean(data.lang, 2) +
-          "\nСтраница: " + clean(data.page, 300)
-      });
+        subject: "Новая заявка с портфолио: " + name,
+        body: emailBody
+      };
+
+      if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact)) {
+        options.replyTo = contact;
+      }
+
+      MailApp.sendEmail(options);
     }
 
     return jsonResponse({ ok: true });
