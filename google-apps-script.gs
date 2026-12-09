@@ -15,7 +15,7 @@
 
 const SHEET_ID = ""; // необязательно: ID таблицы, если скрипт отдельный
 const SHEET_NAME = "Заявка"; // если лист называется иначе — будет взят первый
-const NOTIFY_EMAIL = "tabot1971@gmail.com"; // email для уведомлений о заявках
+const NOTIFY_EMAIL = "tabot1971@gmail.com, tabot@list.ru"; // можно несколько адресов через запятую
 const MAX_REQUESTS_PER_HOUR = 30;
 
 function doPost(e) {
