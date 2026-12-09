@@ -84,8 +84,8 @@ const I18N = {
 
     "about.eyebrow": "Обо мне",
     "about.title": "Кто будет делать ваш проект",
-    "about.p1": "Меня зовут Татьяна Ботова. Я создаю цифровые продукты для малого бизнеса и команд: лендинги, калькуляторы, чат-ботов и трекеры задач. Мне важно, чтобы результат не просто красиво выглядел, а закрывал конкретную задачу — собирал заявки, экономил время или автоматизировал рутину.",
-    "about.p2": "Работаю с современными AI-инструментами: это позволяет быстро собирать рабочую версию и улучшать её вместе с заказчиком. Структура, дизайн и качество остаются под моим контролем.",
+    "about.p1": "Меня зовут Татьяна Ботова. Я создаю цифровые продукты для малого бизнеса, команд и предпринимателей: лендинги, калькуляторы, чат-ботов и трекеры задач. Мне важно, чтобы результат не просто красиво выглядел, а закрывал конкретную задачу — собирал заявки, экономил время или автоматизировал рутину.",
+    "about.p2": "Работаю в вайб-кодинге: AI-инструменты помогают быстро собрать рабочую версию и улучшать её вместе с заказчиком, а структура, дизайн и качество остаются под моим контролем.",
     "about.f1v": "4",
     "about.f1l": "проекта в портфолио",
     "about.f2v": "5",
@@ -363,8 +363,8 @@ const I18N = {
 
     "about.eyebrow": "About",
     "about.title": "Who will build your project",
-    "about.p1": "My name is Tatyana Botova. I create digital products for small businesses and teams: landing pages, calculators, chatbots and task trackers. What matters to me is that the result does not just look good, but solves a specific problem — collects requests, saves time or automates routine work.",
-    "about.p2": "I work with modern AI tools: they help assemble a working version quickly and improve it together with the client. Structure, design and quality stay under my control.",
+    "about.p1": "My name is Tatyana Botova. I create digital products for small businesses, teams and entrepreneurs: landing pages, calculators, chatbots and task trackers. What matters to me is that the result does not just look good, but solves a specific problem — collects requests, saves time or automates routine work.",
+    "about.p2": "I work in vibe coding: AI tools help assemble a working version quickly and improve it together with the client, while structure, design and quality stay under my control.",
     "about.f1v": "4",
     "about.f1l": "projects in the portfolio",
     "about.f2v": "5",
