@@ -17,7 +17,7 @@ const CONFIG = {
   githubLabel: "github.com/tabot1971-ux",
 
   // Google Apps Script Web App URL. Пока пусто — форма работает в демо-режиме.
-  sheetsEndpoint: "https://script.google.com/macros/s/AKfycbyodzhE2In3fNP2H_Oew5cdg-IwqYTtAbPvauQdHTUn07YCyNF--Z5t0PZMqrXlScfqJw/exec",
+  sheetsEndpoint: "https://script.google.com/macros/s/AKfycbxQC_H1W8N8hj_uTVkhtxreGCsh2v75VBiZWYTlc8S2zIGVAhARIT2-KEWKESvnOrdt/exec",
 
   // Адрес сайта после публикации (для canonical/OG). Можно оставить пустым.
   siteUrl: ""
