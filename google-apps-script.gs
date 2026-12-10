@@ -11,11 +11,15 @@
  *
  * SHEET_ID можно оставить пустым, если скрипт создан из таблицы
  * (Расширения → Apps Script): тогда используется привязанная таблица.
+ *
+ * Адрес для уведомлений хранится НЕ в коде, а в свойствах скрипта:
+ * Проект → Настройки проекта → Свойства скрипта → добавить
+ * NOTIFY_EMAIL = адрес (можно несколько через запятую).
  */
 
 const SHEET_ID = ""; // необязательно: ID таблицы, если скрипт отдельный
 const SHEET_NAME = "Заявка"; // если лист называется иначе — будет взят первый
-const NOTIFY_EMAIL = "tabot@list.ru"; // можно несколько адресов через запятую
+const NOTIFY_EMAIL = (PropertiesService.getScriptProperties().getProperty("NOTIFY_EMAIL") || "").trim();
 const MAX_REQUESTS_PER_HOUR = 30;
 
 function doPost(e) {
