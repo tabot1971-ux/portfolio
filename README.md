@@ -231,8 +231,8 @@ portfolio/
 │   ├── img/
 │   │   ├── decatelia-cover.jpg
 │   │   ├── decatelia-mobile.jpg
-│   │   ├── sports-bot-cover.svg
-│   │   ├── sports-bot-mobile.svg
+│   │   ├── sports-bot-cover-v2.svg
+│   │   ├── sports-bot-mobile-v2.svg
 │   │   ├── school-tracker-cover.jpg
 │   │   ├── school-tracker-mobile.svg
 │   │   ├── house-calculator-cover.jpg
