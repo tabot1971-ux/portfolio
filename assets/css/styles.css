@@ -183,7 +183,7 @@ p {
 }
 
 .case-note {
-  margin-top: 10px;
+  margin: 10px 0 22px;
   font-size: 0.86rem;
   color: var(--muted);
   font-style: italic;
