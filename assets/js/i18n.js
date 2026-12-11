@@ -44,7 +44,7 @@ const I18N = {
     "stats.4.label": "недели на лендинг",
 
     "cases.eyebrow": "Портфолио",
-    "cases.title": "Проекты, которые уже работают",
+    "cases.title": "Проекты, которые можно открыть и потрогать",
     "cases.lead": "Четыре задачи — четыре разных решения. Каждый проект можно открыть и посмотреть подробнее.",
     "cases.featured": "Избранный проект",
 
@@ -189,7 +189,8 @@ const I18N = {
     "casePage.viewDemo": "Открыть демо",
     "casePage.writeBotVk": "Написать боту в VK",
     "casePage.community": "Сообщество ВКонтакте",
-    "casePage.study": "Учебный проект",
+    "casePage.study": "Концепт",
+  "casePage.studyNote": "Сделан как демонстрация подхода.",
     "casePage.allCases": "Все кейсы",
     "casePage.year": "Год",
     "casePage.role": "Роль",
@@ -325,7 +326,7 @@ const I18N = {
     "stats.4.label": "weeks for a landing page",
 
     "cases.eyebrow": "Portfolio",
-    "cases.title": "Projects that already work",
+    "cases.title": "Projects you can open and try",
     "cases.lead": "Four tasks — four different solutions. Open any project to see the details.",
     "cases.featured": "Featured project",
 
@@ -470,7 +471,8 @@ const I18N = {
     "casePage.viewDemo": "Open demo",
     "casePage.writeBotVk": "Message the VK bot",
     "casePage.community": "VK community",
-    "casePage.study": "Educational project",
+    "casePage.study": "Concept",
+  "casePage.studyNote": "Built as a demonstration of the approach.",
     "casePage.allCases": "All cases",
     "casePage.year": "Year",
     "casePage.role": "Role",

@@ -182,6 +182,13 @@ p {
   line-height: 1.65;
 }
 
+.case-note {
+  margin-top: 10px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
 .section--dark .lead {
   color: var(--on-dark-muted);
 }
