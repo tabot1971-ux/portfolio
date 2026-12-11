@@ -8,9 +8,9 @@ const CONFIG = {
   // Контакты. Пока пусто — строки скрываются, на сайте остаётся GitHub.
   telegramUrl: "https://t.me/Tatiana_Botova",
   telegramLabel: "@Tatiana_Botova",
-  email: "tabot1971@gmail.com",
-  phone: "+79032104950",
-  phoneLabel: "+7 903 210-49-50",
+  email: "tabot@list.ru",
+  phone: "",
+  phoneLabel: "",
 
   // Постоянные ссылки
   githubUrl: "https://github.com/tabot1971-ux",
